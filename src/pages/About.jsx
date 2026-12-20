@@ -217,14 +217,14 @@ export default function About() {
               <div className="dorm-img-placeholder" onClick={()=>openModal('/pics/boys_d.jpg')}>
                 <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="/pics/boys_d.jpg" alt="Boys Dormitory Exterior"/></div>
               </div>
-              <div className="dorm-img-placeholder" onClick={()=>openModal('pics/boys d 2.jpg')}>
+              <div className="dorm-img-placeholder" onClick={()=>openModal('/pics/boys d 2.jpg')}>
                 <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="/pics/boys d 2.jpg" alt="Boys Dormitory 1"></img>
                 </div>
               </div>
-              <div className="dorm-img-placeholder" onClick={()=>openModal('pics/boys d 1.jpg')}>
+              <div className="dorm-img-placeholder" onClick={()=>openModal('/pics/boys d 1.jpg')}>
                 <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="/pics/boys d 1.jpg" alt="Boys Dormitory 2"></img></div>
               </div>
-              <div className="dorm-img-placeholder" onClick={()=>openModal('pics/boys d 3.jpg')}>
+              <div className="dorm-img-placeholder" onClick={()=>openModal('/pics/boys d 3.jpg')}>
                 <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="/pics/boys d 3.jpg" alt="Boys Dormitory 3"></img></div>
               </div>
             </div>
@@ -237,14 +237,14 @@ export default function About() {
               <div className="dorm-img-placeholder" onClick={()=>openModal('/pics/girls_d.jpg')}>
                 <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="/pics/girls_d.jpg" alt="Girls Dormitry Exterior"/></div>
               </div>
-              <div className="dorm-img-placeholder" onClick={()=>openModal('pics/girls d 1.jpg')}>
-                <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="pics/girls d 1.jpg" alt="Girls Dormitory 1"></img></div>
+              <div className="dorm-img-placeholder" onClick={()=>openModal('/pics/girls d 1.jpg')}>
+                <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="/pics/girls d 1.jpg" alt="Girls Dormitory 1"></img></div>
               </div>
-              <div className="dorm-img-placeholder" onClick={()=>openModal('pics/girls d 2.jpg')}>
-                <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="pics/girls d 2.jpg" alt="Girls Dormitory 2"></img></div>
+              <div className="dorm-img-placeholder" onClick={()=>openModal('/pics/girls d 2.jpg')}>
+                <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="/pics/girls d 2.jpg" alt="Girls Dormitory 2"></img></div>
               </div>
-              <div className="dorm-img-placeholder" onClick={()=>openModal('pics/girls d 3.jpg')}>
-                <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="pics/girls d 3.jpg" alt="Girls Dormitory 3"></img></div>
+              <div className="dorm-img-placeholder" onClick={()=>openModal('/pics/girls d 3.jpg')}>
+                <div style={{textAlign:'center',color:'var(--text-muted)',fontSize:'.8rem'}}><img src="/pics/girls d 3.jpg" alt="Girls Dormitory 3"></img></div>
               </div>
             </div>
           </div>
